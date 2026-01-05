@@ -1,0 +1,1 @@
+Epica respects user privacy and does not collect, store, or share any personal or sensitive information. The app works completely offline, does not require user accounts, and does not use advertisements, analytics tools, or third-party services. No unnecessary permissions are requested, and Epica is safe for users of all age groups.
