@@ -22,4 +22,4 @@ This Privacy Policy may be updated in the future if the app’s functionality ch
 
 ## Contact
 If you have any questions about this Privacy Policy, you may contact us at:  
-Email: your-email@gmail.com
+Email: techosis99@gmail.com
